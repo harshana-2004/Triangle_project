@@ -109,9 +109,15 @@ public class Version2{
 		double c = sc.nextDouble();
 		
 		System.out.println();
-		System.out.printf("Perimeter : %.2f cm%n", perimeter(a,b,c));
-		System.out.println();
-		System.out.printf("Area : %.2f cm²%n", area(a,b,c));
+		if(perimeter(a,b,c) != -1){
+			System.out.printf("Perimeter : %.2f cm%n", perimeter(a,b,c));
+			System.out.println();
+			System.out.printf("Area : %.2f cm²%n", area(a,b,c));
+		}
+		else{
+			System.out.println("Invalid Triangle.");
+		}
+		
 		System.out.println();
 		System.out.println("By sides : " + sideType(a,b,c));
 		System.out.println();
